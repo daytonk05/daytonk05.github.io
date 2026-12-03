@@ -13,8 +13,19 @@
 	text-align: center;
 	font-family: 'Georgia', serif;
 	background-color: #264653;
-	color:  #F1FAEE;
+	color: #F1FAEE;
+	padding-bottom: 10px;
 }
+h1 {
+	font-size: 60px;
+	font-family: "Oswald", serif;
+}
+h2 {
+	font-style: italic;
+	font-size: 25px;
+	font-family: 'Georgia', serif;
+}
+
 h4 {
 	font-style: italic;
 	font-size: 40px;
@@ -22,13 +33,30 @@ h4 {
 }
 h3 {
 	font-size: 30px;
-	img width: 500px;
-	img height: 300px;
+}
+h3 img {
+	width: 500px;
+	height: 300px;
 }
 
 p { /* This is how you add styles for only the p text within the footer. */
 	font-family: Times New Roman;
 	font-size: 20px;
+}
+
+img {
+    float: right;
+    margin-right: 5%;
+    margin-left: 5%;
+}
+
+img {
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.50);
+    cursor: pointer;
 }
 
 /*Don't worry about this section yet*/
@@ -40,23 +68,19 @@ p { /* This is how you add styles for only the p text within the footer. */
  	margin-left: 10px;
  	margin-bottom: 30px;
  	margin-top: 30px;
+ 	padding-left: 10px;
+ 	border: 2px solid hotpink;
  }
  iframe {
- 	min-width: 90%;
- 	margin-right: 10px;
-img {
-    float: right;
-    margin-right: 5%;
-    margin-left: 5%;
-    
-img {
-    transition: transform 0.3s ease;
-}
-
-img:hover {
-    transform: scale(1.05);
-    cursor: pointer;
-}
-
+ 	min-width: 100%;
+ 	margin-right: 10%;
  }
+ 
+ 
+.footer p { /* This is how you add styles for only the p text within the footer. */
+	background-color: hotpink;
+	text-align: center;
+	font-size: 40px;
+	margin-bottom: 0;
+}
 }
